@@ -1,0 +1,14 @@
+# SPEC.lock — Peralta & Saavedra Problem 10.11 (prob:C1-udsp: Trace Class C_1(H) UDSP) (arXiv:2612.39683v1)
+- Source: A. M. Peralta & P. Saavedra, "Double spheres, measures of eccentricity, partial isometries and tripotents", arXiv:2612.39683v1 (Dec 23, 2026), Section 9 & Section 10 (Problem 10.11, \label{prob:C1-udsp}, Proposition \ref{prop:ell1-udsp}).
+- Quantifiers & Conventions:
+  - H: non-zero complex Hilbert space (finite or infinite dimensional; check real case too if relevant, primary is complex C_1(H)).
+  - C_1(H): trace-class operators on H with trace norm ||a||_1 = tr(|a|) = sum s_j(a).
+  - Extreme points d_e(B_{C_1(H)}): rank-1 partial isometries u v^* (||u||=||v||=1); by unitary invariance (a |-> U a V) take e = E_{11} = e_1 e_1^*.
+  - Double sphere Sph_{C_1(H)}^2(E_{11}) = {v in S_{C_1(H)} : ||v - E_{11}||_1 = 2}.
+  - Exact characterization (verify verbatim from src!): ||v||_1 = 1 and ||E_{11} - v||_1 = 2 iff there exists a unitary U = E_{11} + W on C e_1 + e_1^perp (W unitary on e_1^perp) and a positive trace-class P >= 0 with tr(P) = 1 such that -v = U^* P (Wait: check whether U has to be unitary or partial isometry — verify exact characterization of Sph^2(E_{11}) in src/tex/spheres-extreme-points_Dec23_2026_v3.tex!).
+  - Complex ell_1 modulus of Proposition prop:ell1-udsp: delta(eps) = 2 - sqrt(4 - eps^2) (i.e. ||a - v||_1 <= sqrt(4 - eps^2) whenever ||a||_1 <= 1 and ||a - E_{11}||_1 >= eps).
+- Exact Problem to Settle (Problem 10.11):
+  - Let H be a non-zero Hilbert space. Does C_1(H) have the UDSP? If so, can the modulus in Proposition prop:ell1-udsp (2 - sqrt(4 - eps^2) in the complex case, eps in the real case) be used independently of the dimension of H?
+- Closure Target:
+  - PROVE C_1(H) has the UDSP with an explicit dimension-independent modulus (and determine whether 2 - sqrt(4 - eps^2) holds for ALL H, or give an exact counterexample at dim H = 2 disproving 2 - sqrt(4 - eps^2) while proving the true optimal UDSP modulus of C_1(H)!), OR
+  - DISPROVE UDSP for C_1(H)!
